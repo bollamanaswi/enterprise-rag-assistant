@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Generated vector database
+data/vector_store/
+
+# Index backups
+data/backups/
+
+# Uploaded documents
+data/documents/*.pdf
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

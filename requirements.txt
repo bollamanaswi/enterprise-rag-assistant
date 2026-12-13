@@ -1,0 +1,10 @@
+python-dotenv
+pypdf
+numpy
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+python-multipart
+sentence-tranformers
+requests
