@@ -384,13 +384,3 @@ python -m unittest tests.test\_rag\_pipeline -v
 
 
 
-\## Acknowledgements
-
-
-
-This project was inspired by the Enterprise RAG Assistant
-
-repository by YASWANTHI-DEV and implemented independently
-
-for learning and demonstration purposes.
-
